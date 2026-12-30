@@ -2,6 +2,8 @@
 
 **Scientific, RPN, graphing and algebra (CAS) calculator firmware for the [ClockworkPi PicoCalc](https://github.com/clockworkpi/PicoCalc) with a Raspberry Pi Pico 2 W.**
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 SuperCALC is a single MicroPython firmware image for the PicoCalc. It combines a custom C math module, the [Eigenmath](https://georgeweigt.github.io/) computer algebra engine and LofiFren's PicoCalc display and keyboard drivers. Floats are IEEE 754 double precision, so calculations carry 15–16 significant digits. It also has a startup splash screen. 😁
 
 ---
